@@ -12,8 +12,8 @@ android {
         applicationId = "dev.idlesign.fp30xcompanion"
         minSdk = 23
         targetSdk = 36
-        versionCode = 16
-        versionName = "0.4.10"
+        versionCode = 17
+        versionName = "0.5.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
